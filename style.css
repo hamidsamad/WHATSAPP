@@ -1,4 +1,3 @@
-/* RESET */
 * {
   margin: 0;
   padding: 0;
@@ -10,13 +9,11 @@ body {
   background: #111b21;
 }
 
-/* APP */
 .app {
   display: flex;
   height: 100vh;
 }
 
-/* SIDEBAR */
 .sidebar {
   width: 30%;
   background: #202c33;
@@ -24,7 +21,6 @@ body {
   flex-direction: column;
 }
 
-/* HEADER */
 .sidebar-header {
   display: flex;
   justify-content: space-between;
@@ -42,7 +38,7 @@ body {
 
 .profile img {
   border-radius: 50%;
-  height: 30pxx;
+  height: 30px;
 }
 
 .icons span {
@@ -50,7 +46,6 @@ body {
   cursor: pointer;
 }
 
-/* SEARCH */
 .search-box {
   padding: 10px;
 }
@@ -64,7 +59,6 @@ body {
   color: white;
 }
 
-/* TABS */
 .tabs {
   display: flex;
   padding: 10px;
@@ -82,7 +76,6 @@ body {
   background: #00a884;
 }
 
-/* CHAT LIST */
 .chat-list {
   flex: 1;
   overflow-y: auto;
@@ -124,7 +117,6 @@ body {
   color: #aaa;
 }
 
-/* CHAT AREA */
 .chat-area {
   width: 70%;
   display: flex;
@@ -132,7 +124,6 @@ body {
   background: #0b141a;
 }
 
-/* HEADER */
 .chat-header {
   display: flex;
   justify-content: space-between;
@@ -151,21 +142,18 @@ body {
   height: 30px;
 }
 
-/* DATE */
 .date {
   text-align: center;
   margin: 10px;
   color: #ccc;
 }
 
-/* MESSAGES */
 .messages {
   flex: 1;
   padding: 20px;
   overflow-y: auto;
 }
 
-/* MESSAGE */
 .msg {
   max-width: 60%;
   padding: 10px 15px;
@@ -175,7 +163,6 @@ body {
   line-height: 1.4;
 }
 
-/* SENT */
 .sent {
   background: #005c4b;
   color: white;
@@ -183,20 +170,17 @@ body {
   border-bottom-right-radius: 3px;
 }
 
-/* RECEIVED */
 .received {
   background: #202c33;
   color: white;
   border-bottom-left-radius: 3px;
 }
 
-/* IMAGE MESSAGE */
 .image-msg img {
   width: 100%;
   border-radius: 10px;
 }
 
-/* INPUT */
 .input-area {
   display: flex;
   align-items: center;
@@ -223,7 +207,6 @@ body {
   cursor: pointer;
 }
 
-/* SCROLL */
 .chat-list::-webkit-scrollbar,
 .messages::-webkit-scrollbar {
   width: 6px;
@@ -235,9 +218,6 @@ body {
   border-radius: 10px;
 }
 
-/* RESPONSIVE */
-
-/* TABLET */
 @media (max-width: 900px) {
   .sidebar {
     width: 40%;
@@ -247,7 +227,6 @@ body {
   }
 }
 
-/* MOBILE */
 @media (max-width: 600px) {
   .sidebar {
     width: 100%;
